@@ -1,49 +1,54 @@
-
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { BrainCircuit, Code, Layers, ShieldCheck, Workflow, Zap, ArrowRight, Check } from "lucide-react";
-import { Card, CardHeader, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
+import { ArrowRight, Cpu, FlaskConical, Scale, ShieldCheck, Workflow, Zap } from "lucide-react";
+import { Icons } from "@/components/icons";
 
-
-const features = [
+const modelLineup = [
     {
-      icon: <BrainCircuit className="h-8 w-8 text-primary" />,
-      title: 'Build Intelligent Agents',
-      description: 'Go beyond simple chatbots. Build, test, and deploy sophisticated AI agents that can reason, plan, and execute complex, multi-step tasks for you.',
-    },
-    {
-      icon: <Layers className="h-8 w-8 text-primary" />,
-      title: 'Fine-Tune Your Own Models',
-      description: 'Train and fine-tune foundation models on your own data. Create highly-specialized AI solutions that are perfectly tailored to your unique use cases.',
-    },
-    {
-      icon: <Code className="h-8 w-8 text-primary" />,
-      title: 'AI-Powered Code Generation',
-      description: 'Accelerate development with an AI partner that writes clean, production-ready code, generates tests, and helps you debug faster than ever before.',
+      icon: <Cpu className="h-8 w-8 text-primary" />,
+      title: 'Supernova (25M USLM)',
+      description: 'Ultra-small, lightweight, designed for phones, edge devices, and low-resource environments.',
     },
     {
       icon: <Zap className="h-8 w-8 text-primary" />,
-      title: 'Scalable Infrastructure',
-      description: 'Deploy your AI applications on a scalable and secure infrastructure. We handle the complexities of GPU/TPU management so you can focus on building.',
+      title: 'Horizon (750M SLM)',
+      description: 'Small yet powerful model, optimized for chat, reasoning, and enterprise workflows.',
     },
     {
-      icon: <ShieldCheck className="h-8 w-8 text-primary" />,
-      title: 'Enterprise-Grade Security',
-      description: 'Deploy with confidence. We provide robust security features, data privacy controls, and compliance tools to protect your applications and users.',
-    },
-     {
-      icon: <Workflow className="h-8 w-8 text-primary" />,
-      title: 'Seamless Integration',
-      description: 'Connect your existing infrastructure and tools with our flexible APIs. AlgoRythm integrates smoothly into your current development workflow.',
+      icon: <Scale className="h-8 w-8 text-primary" />,
+      title: 'Rythm Europa (9B LLM)',
+      description: 'Our flagship large-scale foundation model, designed for scalable reasoning and multimodal expansion.',
     },
   ];
 
+const howItWorks = [
+    {
+        step: 1,
+        title: "Foundation Training",
+        description: "We build our models from scratch with diverse, high-quality datasets to establish a strong, generalist baseline."
+    },
+    {
+        step: 2,
+        title: "Domain Fine-Tuning",
+        description: "We train on specialized data for finance, healthcare, law, and more, pushing models to domain-level perfection."
+    },
+    {
+        step: 3,
+        title: "Validation & Benchmarking",
+        description: "Our models undergo rigorous testing and benchmarking to ensure they meet industry-grade reliability and accuracy."
+    },
+    {
+        step: 4,
+        title: "Deployment",
+        description: "We deliver our models via secure APIs, agentic frameworks, and scalable enterprise solutions."
+    },
+];
+
 export default function Home() {
     const heroImage = PlaceHolderImages.find(p => p.id === 'hero-image-1');
-    const demoGraphic = PlaceHolderImages.find(p => p.id === 'demo-graphic');
 
     return (
     <div className="flex flex-col min-h-screen">
@@ -87,17 +92,17 @@ export default function Home() {
             <section className="py-24 sm:py-32">
                  <div className="container mx-auto px-4 md:px-6">
                     <div className="text-center max-w-3xl mx-auto">
-                        <p className="text-base font-semibold leading-7 text-primary font-headline">What We Do</p>
+                        <p className="text-base font-semibold leading-7 text-primary font-headline">Our Models</p>
                         <h2 className="mt-2 font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                            The Complete Platform for AI Innovation
+                            Intelligence, Engineered from the Ground Up
                         </h2>
                         <p className="mt-6 text-lg text-muted-foreground">
-                           Stop wrestling with fragmented tools. AlgoRythm brings together everything you need to ship AI products faster. Explore our interactive demos to see our platform in action.
+                           We don’t just wrap APIs. AlgoRythm Tech builds, trains, and fine-tunes its own powerful AI models in India, designed for precision, efficiency, and trust.
                         </p>
                     </div>
 
                     <div className="mt-20 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-                        {features.map((feature) => (
+                        {modelLineup.map((feature) => (
                              <div key={feature.title} className="text-left bg-card p-6 rounded-lg border">
                                 {feature.icon}
                                 <h3 className="font-headline text-xl font-bold mt-4">{feature.title}</h3>
@@ -107,20 +112,77 @@ export default function Home() {
                     </div>
                 </div>
             </section>
+            
+            <section className="py-24 sm:py-32 bg-muted/20">
+                <div className="container mx-auto px-4 md:px-6">
+                    <div className="text-center max-w-3xl mx-auto">
+                        <p className="text-base font-semibold leading-7 text-primary font-headline">How We Work</p>
+                        <h2 className="mt-2 font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+                            From Raw Data to Real-World Impact
+                        </h2>
+                        <p className="mt-6 text-lg text-muted-foreground">
+                           Our methodical process ensures that every model we ship is reliable, accurate, and ready for enterprise-scale challenges.
+                        </p>
+                    </div>
+                     <div className="relative mt-20">
+                        <div className="absolute left-1/2 top-0 bottom-0 w-px bg-border -translate-x-1/2" aria-hidden="true"></div>
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-16">
+                            {howItWorks.map((item, index) => (
+                                <div key={item.title} className={`relative flex items-start gap-6 ${index % 2 === 1 ? 'md:flex-row-reverse' : ''}`}>
+                                    <div className={`flex-shrink-0 w-12 h-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-lg font-bold ring-8 ring-background ${index % 2 === 1 ? 'md:ml-auto' : 'md:mr-auto'}`}>
+                                        {item.step}
+                                    </div>
+                                    <div className={`${index % 2 === 1 ? 'md:text-right' : ''}`}>
+                                        <h3 className="font-headline text-xl font-bold">{item.title}</h3>
+                                        <p className="mt-2 text-muted-foreground">{item.description}</p>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-             <section className="py-24 sm:py-32 bg-muted/20">
+             <section className="py-24 sm:py-32">
                 <div className="container mx-auto px-4 md:px-6">
                     <div className="text-center">
                         <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                           Ready to build the future?
+                           How We’re Different
                         </h2>
-                        <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-                            Explore our interactive demos and see for yourself how AlgoRythm can accelerate your AI development.
-                        </p>
-                        <div className="mt-8 flex justify-center">
+                        <ul className="mt-8 max-w-4xl mx-auto grid md:grid-cols-2 gap-x-8 gap-y-4 text-left">
+                            <li className="flex items-start gap-3">
+                               <FlaskConical className="h-6 w-6 text-primary flex-shrink-0 mt-1" /> 
+                               <div>
+                                    <h3 className="font-semibold">Deep Engineering & Fine-Tuning</h3>
+                                    <p className="text-muted-foreground text-sm">We engineer models AND fine-tune them for real-world use cases, ensuring domain-specific excellence.</p>
+                                </div>
+                            </li>
+                            <li className="flex items-start gap-3">
+                               <Zap className="h-6 w-6 text-primary flex-shrink-0 mt-1" /> 
+                               <div>
+                                    <h3 className="font-semibold">Efficient & Deployable Now</h3>
+                                    <p className="text-muted-foreground text-sm">Our USLMs & SLMs prove you don’t need billions of parameters to create immediate business value.</p>
+                                </div>
+                            </li>
+                             <li className="flex items-start gap-3">
+                               <Scale className="h-6 w-6 text-primary flex-shrink-0 mt-1" /> 
+                               <div>
+                                    <h3 className="font-semibold">Scalable Global Challengers</h3>
+                                    <p className="text-muted-foreground text-sm">Our flagship LLMs are built with efficiency and scalability in mind to compete on a global scale.</p>
+                                </div>
+                            </li>
+                             <li className="flex items-start gap-3">
+                               <ShieldCheck className="h-6 w-6 text-primary flex-shrink-0 mt-1" /> 
+                               <div>
+                                    <h3 className="font-semibold">Precision and Trust Over Scale</h3>
+                                    <p className="text-muted-foreground text-sm">We believe in building AI that is reliable, auditable, and trustworthy, not just massive.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <div className="mt-12 flex justify-center">
                             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
                                 <Link href="/demos">
-                                    View Interactive Demos <ArrowRight className="ml-2 h-5 w-5" />
+                                    Explore Interactive Demos <ArrowRight className="ml-2 h-5 w-5" />
                                 </Link>
                             </Button>
                         </div>

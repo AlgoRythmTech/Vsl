@@ -1,19 +1,25 @@
 import Link from "next/link";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
-import { Code, FileText, ArrowRight } from "lucide-react";
+import { Code, FileText, ArrowRight, Bot } from "lucide-react";
 
 const demos = [
     {
         icon: <Code className="h-8 w-8 text-primary" />,
-        title: "Code Generation",
+        title: "Code Generation Sandbox",
         description: "Generate UI components and code snippets in real-time from natural language prompts. See how our AI can accelerate your development workflow.",
         href: "/demos/code-generation"
     },
     {
         icon: <FileText className="h-8 w-8 text-primary" />,
-        title: "AI-Powered Q&A",
-        description: "Ask questions about your own documents. Our platform uses Retrieval-Augmented Generation (RAG) to provide answers with cited sources.",
+        title: "RAG / Knowledge Base Demo",
+        description: "Upload a document and ask questions. Our platform uses Retrieval-Augmented Generation (RAG) to provide answers with cited sources.",
         href: "/demos/rag-provenance"
+    },
+    {
+        icon: <Bot className="h-8 w-8 text-primary" />,
+        title: "Agent Workflow Simulation",
+        description: "Watch a step-by-step animation of an AI agent solving a task like booking a meeting and sending a summary email. See how agent stacks work.",
+        href: "/demos/agent-workflow"
     }
 ];
 
@@ -29,7 +35,7 @@ export default function DemosPage() {
                 </p>
             </div>
 
-            <div className="mt-20 max-w-4xl mx-auto grid gap-8 md:grid-cols-2">
+            <div className="mt-20 max-w-5xl mx-auto grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                 {demos.map((demo) => (
                     <Link href={demo.href} key={demo.title} className="block group">
                         <Card className="h-full flex flex-col justify-between hover:border-primary transition-colors">
