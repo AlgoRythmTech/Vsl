@@ -1,9 +1,10 @@
+
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight, Cpu, FlaskConical, Scale, ShieldCheck, Workflow, Zap } from "lucide-react";
+import { ArrowRight, Cpu, FlaskConical, Scale, ShieldCheck, CheckCircle, ListChecks, Play, Target, Zap } from "lucide-react";
 import { Icons } from "@/components/icons";
 
 const modelLineup = [
@@ -45,6 +46,29 @@ const howItWorks = [
         title: "Deployment",
         description: "We deliver our models via secure APIs, agentic frameworks, and scalable enterprise solutions."
     },
+];
+
+const workflowSteps = [
+    {
+        icon: <Target className="h-6 w-6 text-primary" />,
+        title: "Define Goal",
+        description: "Agent understands the end goal: 'Book a meeting and send a summary email.'",
+    },
+    {
+        icon: <ListChecks className="h-6 w-6 text-primary" />,
+        title: "Create Plan",
+        description: "The agent breaks down the goal into a sequence of actionable steps.",
+    },
+    {
+        icon: <Play className="h-6 w-6 text-primary" />,
+        title: "Execute Steps",
+        description: "The agent executes the plan, calling tools like `bookMeeting` and `sendEmail`.",
+    },
+    {
+        icon: <CheckCircle className="h-6 w-6 text-primary" />,
+        title: "Verify Outcome",
+        description: "The agent confirms all steps were completed and reports back to the user.",
+    }
 ];
 
 export default function Home() {
@@ -96,21 +120,35 @@ export default function Home() {
                            Powerful Automation
                         </h2>
                         <p className="mt-6 text-lg text-muted-foreground">
-                           Watch how our platform automates complex workflows, from code generation to deployment, saving you time and reducing errors.
+                           Our platform automates complex workflows, from code generation to deployment. See how our agentic framework handles a multi-step task like booking a meeting and sending a summary email.
                         </p>
                     </div>
-                     <div className="mt-16 relative shadow-2xl rounded-xl overflow-hidden bg-muted">
-                        <video
-                            className="w-full aspect-video"
-                            controls
-                            poster="https://picsum.photos/seed/video-poster/1280/720"
-                            data-ai-hint="abstract technology"
-                            >
-                            <source src="/automation-video.mp4" type="video/mp4" />
-                            Your browser does not support the video tag.
-                        </video>
-                        <div className="absolute inset-0 bg-black/20 pointer-events-none" />
-                     </div>
+                    <div className="mt-16 max-w-4xl mx-auto p-8 rounded-xl shadow-2xl bg-muted/50 border border-border">
+                        <div className="relative">
+                            <div className="absolute left-1/2 top-3 bottom-3 w-0.5 bg-border -translate-x-1/2 hidden sm:block" aria-hidden="true"></div>
+                            
+                            <div className="grid sm:grid-cols-4 gap-y-10 sm:gap-y-0 sm:gap-x-8 text-center">
+                                {workflowSteps.map((step) => (
+                                    <div key={step.title} className="relative flex flex-col items-center">
+                                        <div className="relative">
+                                            <div className="w-12 h-12 rounded-full bg-background border-2 border-primary/50 flex items-center justify-center text-xl font-bold ring-8 ring-muted/50 z-10">
+                                                {step.icon}
+                                            </div>
+                                        </div>
+                                        <h3 className="font-headline text-lg font-bold mt-4">{step.title}</h3>
+                                        <p className="mt-1 text-sm text-muted-foreground">{step.description}</p>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                    </div>
+                     <div className="mt-12 text-center">
+                        <Button asChild size="lg" variant="outline">
+                            <Link href="/demos/agent-workflow">
+                                See Full Workflow <ArrowRight className="ml-2 h-5 w-5" />
+                            </Link>
+                        </Button>
+                    </div>
                 </div>
             </section>
 
@@ -208,7 +246,7 @@ export default function Home() {
                                <div>
                                     <h3 className="font-semibold">Precision and Trust Over Scale</h3>
                                     <p className="text-muted-foreground text-sm">We believe in building AI that is reliable, auditable, and trustworthy, not just massive.</p>
-                                </div>
+                               </div>
                             </li>
                         </ul>
                         <div className="mt-12 flex justify-center">
@@ -225,3 +263,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
