@@ -10,8 +10,8 @@ const team = [
     {
         name: "Sri Aasrith Souri Kompella",
         role: "Founder & CEO",
-        avatar: "/founder-photo.jpg",
-        description: "At the age of 14, Aasrith founded AlgoRythm Tech with a powerful vision: to build the AI-native future. As a young, self-taught prodigy in artificial intelligence, he is driven by the belief that AI development should be accessible, powerful, and limitless. He is the chief architect behind the AlgoRythm platform, leading the charge to create tools that empower developers to build the next generation of intelligent applications.",
+        avatar: "https://picsum.photos/seed/founder/128/128",
+        description: "At the age of 14, Aasrith founded AlgoRythm Tech with a powerful vision: to build the AI-native future. As a young, self-taught prodigy in artificial intelligence, he is the chief architect behind the AlgoRythm platform, leading the charge to create tools that empower developers to build the next generation of intelligent applications.",
         dataAiHint: "man portrait"
     },
 ];
