@@ -20,6 +20,10 @@ export const siteConfig = {
       href: "/demos",
     },
     {
+      title: "Blog",
+      href: "/blog",
+    },
+    {
       title: "Contact",
       href: "/contact",
     },
@@ -29,6 +33,7 @@ export const siteConfig = {
         title: "Company",
         items: [
           { title: "About", href: "/about" },
+          { title: "Blog", href: "/blog" },
           { title: "Contact", href: "/contact" },
           { title: "Careers", href: "/careers" },
         ],
