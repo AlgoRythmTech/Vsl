@@ -50,9 +50,12 @@ const assistantFlow = ai.defineFlow(
     const toolRequest = response.toolRequest();
 
     if (toolRequest) {
-        // For this app, we'll just confirm the tool is being called.
-        // A more advanced implementation would execute the tool and return the result.
-        return { answer: "I'm working on that request for you now." };
+        const toolResponse = await toolRequest.run(bookDemo);
+        if (toolResponse?.output) {
+            return { answer: (toolResponse.output as { message: string }).message };
+        }
+        // Fallback if the tool runs but fails to produce expected output
+        return { answer: "I'm having trouble booking the demo right now. Please try again in a moment." };
     }
 
     const answer = response.text();
