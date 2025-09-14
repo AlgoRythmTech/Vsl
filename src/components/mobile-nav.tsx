@@ -33,12 +33,7 @@ export function MobileNav() {
           className="flex items-center pl-6"
           onOpenChange={setOpen}
         >
-          <div className="dark:hidden">
-            <Image src="/algorythm-logo.svg" alt="AlgoRythm Logo" width={24} height={24} className="mr-2" />
-          </div>
-          <div className="hidden dark:block">
-             <Image src="/algorythm-logo-dark.svg" alt="AlgoRythm Logo" width={24} height={24} className="mr-2" />
-          </div>
+          <Image src="/algorythm-logo-dark.svg" alt="AlgoRythm Logo" width={24} height={24} className="mr-2" />
           <span className="font-bold">{siteConfig.name}</span>
         </MobileLink>
         <ScrollArea className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">

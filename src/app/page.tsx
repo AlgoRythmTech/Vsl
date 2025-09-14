@@ -79,7 +79,7 @@ export default function Home() {
                             data-ai-hint={heroImage.imageHint}
                             priority
                             />
-                        <div className="absolute inset-0 bg-black/20" />
+                        <div className="absolute inset-0 bg-black/50" />
                      </div>
                 </section>
             )}
@@ -87,12 +87,12 @@ export default function Home() {
             <section className="py-24 sm:py-32">
                  <div className="container mx-auto px-4 md:px-6">
                     <div className="text-center max-w-3xl mx-auto">
-                        <p className="text-base font-semibold leading-7 text-primary font-headline">Why AlgoRythm</p>
+                        <p className="text-base font-semibold leading-7 text-primary font-headline">What We Do</p>
                         <h2 className="mt-2 font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                             The Complete Platform for AI Innovation
                         </h2>
                         <p className="mt-6 text-lg text-muted-foreground">
-                           Stop wrestling with fragmented tools. AlgoRythm brings together everything you need to ship AI products faster.
+                           Stop wrestling with fragmented tools. AlgoRythm brings together everything you need to ship AI products faster. Explore our interactive demos to see our platform in action.
                         </p>
                     </div>
 
@@ -108,7 +108,7 @@ export default function Home() {
                 </div>
             </section>
 
-             <section className="py-24 sm:py-32">
+             <section className="py-24 sm:py-32 bg-muted/20">
                 <div className="container mx-auto px-4 md:px-6">
                     <div className="text-center">
                         <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -120,7 +120,7 @@ export default function Home() {
                         <div className="mt-8 flex justify-center">
                             <Button asChild size="lg">
                                 <Link href="/demos">
-                                    View Demos <ArrowRight className="ml-2 h-5 w-5" />
+                                    View Interactive Demos <ArrowRight className="ml-2 h-5 w-5" />
                                 </Link>
                             </Button>
                         </div>

@@ -25,7 +25,7 @@ export default function DemosPage() {
                     Interactive Demos
                 </h1>
                 <p className="mt-6 text-lg text-muted-foreground">
-                    Experience the power of AlgoRythm firsthand. Explore our interactive demos to see how our AI can accelerate your workflow.
+                    Experience the power of AlgoRythm firsthand. These demos are powered by live Genkit flows and use your Gemini API key to showcase generative AI capabilities.
                 </p>
             </div>
 

@@ -16,7 +16,7 @@ export const siteConfig = {
       href: "/about",
     },
     {
-      title: "Demos",
+      title: "Interactive Demos",
       href: "/demos",
     },
     {
@@ -48,7 +48,7 @@ export const siteConfig = {
       {
         title: "Resources",
         items: [
-          { title: "Demos", href: "/demos" },
+          { title: "Interactive Demos", href: "/demos" },
           { title: "FAQ", href: "/faq" },
         ],
       }
