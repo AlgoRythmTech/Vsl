@@ -11,31 +11,31 @@ import { Card, CardHeader, CardContent, CardTitle, CardDescription } from "@/com
 const features = [
     {
       icon: <BrainCircuit className="h-8 w-8 text-primary" />,
-      title: 'AI-Native Development',
-      description: 'Build applications with AI at the core. Our platform streamlines the entire lifecycle, from data ingestion to model deployment and observability.',
+      title: 'Build Intelligent Agents',
+      description: 'Go beyond simple chatbots. Build, test, and deploy sophisticated AI agents that can reason, plan, and execute complex, multi-step tasks for you.',
     },
     {
       icon: <Layers className="h-8 w-8 text-primary" />,
-      title: 'Multi-Modal Intelligence',
-      description: 'Go beyond text. Leverage models that understand and process images, audio, and video to create richer, more intuitive user experiences.',
+      title: 'Fine-Tune Your Own Models',
+      description: 'Train and fine-tune foundation models on your own data. Create highly-specialized AI solutions that are perfectly tailored to your unique use cases.',
+    },
+    {
+      icon: <Code className="h-8 w-8 text-primary" />,
+      title: 'AI-Powered Code Generation',
+      description: 'Accelerate development with an AI partner that writes clean, production-ready code, generates tests, and helps you debug faster than ever before.',
+    },
+    {
+      icon: <Zap className="h-8 w-8 text-primary" />,
+      title: 'Scalable Infrastructure',
+      description: 'Deploy your AI applications on a scalable and secure infrastructure. We handle the complexities of GPU/TPU management so you can focus on building.',
     },
     {
       icon: <ShieldCheck className="h-8 w-8 text-primary" />,
       title: 'Enterprise-Grade Security',
       description: 'Deploy with confidence. We provide robust security features, data privacy controls, and compliance tools to protect your applications and users.',
     },
-    {
-      icon: <Zap className="h-8 w-8 text-primary" />,
-      title: 'Agentic Workflows',
-      description: 'Automate complex processes with intelligent AI agents. Design, build, and deploy autonomous systems that can reason, plan, and execute tasks.',
-    },
-    {
-      icon: <Workflow className="h-8 w-8 text-primary" />,
-      title: 'Custom Model Training',
-      description: 'Fine-tune foundation models with your own data to create highly specialized and accurate AI solutions tailored to your specific use cases.',
-    },
      {
-      icon: <Code className="h-8 w-8 text-primary" />,
+      icon: <Workflow className="h-8 w-8 text-primary" />,
       title: 'Seamless Integration',
       description: 'Connect your existing infrastructure and tools with our flexible APIs. AlgoRythm integrates smoothly into your current development workflow.',
     },
@@ -131,5 +131,3 @@ export default function Home() {
     </div>
   );
 }
-
-    

@@ -6,13 +6,13 @@ const demos = [
     {
         icon: <Code className="h-8 w-8 text-primary" />,
         title: "Code Generation",
-        description: "Generate UI components and code snippets in real-time from natural language prompts.",
+        description: "Generate UI components and code snippets in real-time from natural language prompts. See how our AI can accelerate your development workflow.",
         href: "/demos/code-generation"
     },
     {
         icon: <FileText className="h-8 w-8 text-primary" />,
-        title: "RAG & Document Q&A",
-        description: "Ask questions about your documents and get answers with cited sources from a knowledge base.",
+        title: "AI-Powered Q&A",
+        description: "Ask questions about your own documents. Our platform uses Retrieval-Augmented Generation (RAG) to provide answers with cited sources.",
         href: "/demos/rag-provenance"
     }
 ];

@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { Menu } from "lucide-react"
+import { Icons } from "./icons"
 
 export function MobileNav() {
   const [open, setOpen] = React.useState(false)
@@ -33,7 +34,7 @@ export function MobileNav() {
           className="flex items-center pl-6"
           onOpenChange={setOpen}
         >
-          <Image src="/algorythm-logo.svg" alt="AlgoRythm Logo" width={24} height={24} className="mr-2" />
+          <Icons.logo className="mr-2 h-6 w-6" />
           <span className="font-bold">{siteConfig.name}</span>
         </MobileLink>
         <ScrollArea className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
@@ -85,5 +86,3 @@ function MobileLink({
     </Link>
   )
 }
-
-    

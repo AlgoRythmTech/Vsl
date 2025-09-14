@@ -7,6 +7,7 @@ import Image from "next/image"
 
 import { siteConfig } from "@/config/site"
 import { cn } from "@/lib/utils"
+import { Icons } from "./icons"
 
 export function MainNav() {
   const pathname = usePathname()
@@ -14,7 +15,7 @@ export function MainNav() {
   return (
     <div className="mr-4 hidden md:flex">
       <Link href="/" className="mr-6 flex items-center space-x-2">
-        <Image src="/algorythm-logo.svg" alt="AlgoRythm Logo" width={32} height={32} />
+        <Icons.logo className="h-6 w-6" />
         <span className="hidden font-bold sm:inline-block font-headline">
           {siteConfig.name}
         </span>
@@ -41,5 +42,3 @@ export function MainNav() {
     </div>
   )
 }
-
-    

@@ -10,8 +10,8 @@ const team = [
     {
         name: "Sri Aasrith Souri Kompella",
         role: "Founder & CEO",
-        avatar: "https://picsum.photos/seed/ceo/128/128",
-        description: "Aasrith is a visionary entrepreneur with a deep passion for artificial intelligence and its potential to reshape industries. He founded AlgoRythm Tech to build an AI-native future, where intelligent applications are easy to create, deploy, and scale.",
+        avatar: "/founder-photo.jpg",
+        description: "At the age of 14, Aasrith founded AlgoRythm Tech with a powerful vision: to build the AI-native future. As a young, self-taught prodigy in artificial intelligence, he is driven by the belief that AI development should be accessible, powerful, and limitless. He is the chief architect behind the AlgoRythm platform, leading the charge to create tools that empower developers to build the next generation of intelligent applications.",
         dataAiHint: "man portrait"
     },
 ];
@@ -49,10 +49,10 @@ export default function AboutPage() {
                     <div className="text-center max-w-3xl mx-auto">
                         <p className="text-base font-semibold leading-7 text-primary font-headline">Our Story</p>
                         <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl mt-2">
-                            We are building the platform for the new era of software.
+                           Founded by a new generation of builder.
                         </h1>
                         <p className="mt-6 text-lg text-muted-foreground">
-                           AlgoRythm Tech was founded on the belief that AI will fundamentally change how software is built. Our mission is to provide developers with the tools they need to create, deploy, and scale the next generation of intelligent applications. We're a team of builders, innovators, and dreamers passionate about making AI development accessible to everyone.
+                           AlgoRythm Tech was born from the idea that the future of software is intelligent. Founded by a 14-year-old entrepreneur, our mission is to dismantle the barriers to AI development. We provide developers with the tools to create, deploy, and scale the next generation of world-changing applications, proving that a great idea knows no age.
                         </p>
                     </div>
                 </div>
@@ -110,7 +110,7 @@ export default function AboutPage() {
                                     alt={member.name}
                                     width={128}
                                     height={128}
-                                    className="rounded-full mb-4 shadow-lg border-2 border-primary"
+                                    className="rounded-full mb-4 shadow-lg border-2 border-primary object-cover"
                                     data-ai-hint={member.dataAiHint}
                                 />
                                 <h3 className="font-headline text-xl font-bold">{member.name}</h3>
@@ -138,5 +138,3 @@ export default function AboutPage() {
         </div>
     )
 }
-
-    
