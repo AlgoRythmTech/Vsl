@@ -50,20 +50,26 @@ const assistantFlow = ai.defineFlow(
     const toolRequest = response.toolRequest();
 
     if (toolRequest) {
-        const toolResponse = await toolRequest.run(bookDemo);
-        if (toolResponse?.output) {
-            return { answer: (toolResponse.output as { message: string }).message };
-        }
-        // Fallback if the tool runs but fails to produce expected output
-        return { answer: "I'm having trouble booking the demo right now. Please try again in a moment." };
+      // The model asked to use a tool.
+      const toolResponse = await toolRequest.run(bookDemo);
+      
+      // Check if the tool executed successfully and returned the expected output.
+      if (toolResponse?.output?.message) {
+        // The tool's output schema has a 'message' field.
+        return { answer: toolResponse.output.message };
+      }
+      
+      // Fallback if the tool runs but fails to produce the expected output.
+      return { answer: "I seem to have trouble using my tools right now. Please try again in a moment." };
     }
 
     const answer = response.text();
     if (answer) {
+      // The model returned a direct text answer.
       return { answer };
     }
     
     // Fallback response if the model doesn't return text or a tool request.
-    return { answer: "Sorry, I'm having trouble understanding. Could you rephrase?" };
+    return { answer: "Sorry, I'm having trouble understanding. Could you please rephrase your request?" };
   }
 );

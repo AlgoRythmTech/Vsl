@@ -15,12 +15,12 @@ export default function AgentWorkflowPage() {
                 <div className="aspect-video w-full overflow-hidden rounded-lg border bg-muted shadow-lg">
                     <video
                         className="w-full h-full object-contain"
+                        width="1920"
+                        height="1080"
                         autoPlay
                         loop
                         muted
                         playsInline
-                        width="1920"
-                        height="1080"
                     >
                         <source src="/agent-workflow-simulation.mp4" type="video/mp4" />
                         Your browser does not support the video tag.

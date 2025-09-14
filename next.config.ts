@@ -12,23 +12,23 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'placehold.co',
-        port: '',
-        pathname: '/**',
-      },
-      {
-        protocol: 'https',
-        hostname: 'images.unsplash.com',
-        port: '',
-        pathname: '/**',
-      },
-      {
-        protocol: 'https',
-        hostname: 'picsum.photos',
-        port: '',
-        pathname: '/**',
+        hostname: '**',
       },
     ],
+  },
+  webpack(config) {
+    config.module.rules.push({
+      test: /\.mp4$/,
+      use: {
+        loader: 'file-loader',
+        options: {
+          name: '[name].[hash].[ext]',
+          publicPath: '/_next/static/media',
+          outputPath: 'static/media',
+        },
+      },
+    });
+    return config;
   },
 };
 
