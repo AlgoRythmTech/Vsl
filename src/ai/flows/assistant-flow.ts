@@ -47,8 +47,8 @@ const assistantFlow = ai.defineFlow(
   async (input) => {
     const {output} = await prompt(input);
 
-    if (output!.answer) {
-        return output!;
+    if (output?.answer) {
+        return output;
     }
     
     // If the model returns a tool request, we just return a canned response.
