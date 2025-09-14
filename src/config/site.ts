@@ -20,8 +20,8 @@ export const siteConfig = {
       href: "/demos",
     },
     {
-      title: "Blog",
-      href: "/blog",
+      title: "Request Demo",
+      href: "mailto:helpdeskalgt@gmail.com",
     },
   ],
   footerNav: [
@@ -29,7 +29,6 @@ export const siteConfig = {
         title: "Company",
         items: [
           { title: "About", href: "/about" },
-          { title: "Blog", href: "/blog" },
           { title: "Contact", href: "/contact" },
           { title: "Careers", href: "/careers" },
         ],
@@ -58,5 +57,3 @@ export const siteConfig = {
     secondary_email: "missionastraea@algorythmtech.in",
   },
 }
-
-    
