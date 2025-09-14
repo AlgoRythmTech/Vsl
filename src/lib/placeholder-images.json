@@ -1,3 +1,71 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image-1",
+      "description": "Abstract visualization of AI data streams and networks.",
+      "imageUrl": "https://picsum.photos/seed/hero1/2432/1442",
+      "imageHint": "abstract network"
+    },
+    {
+      "id": "partner-logo-1",
+      "description": "Placeholder for partner logo 1",
+      "imageUrl": "https://picsum.photos/seed/logo1/158/48",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "partner-logo-2",
+      "description": "Placeholder for partner logo 2",
+      "imageUrl": "https://picsum.photos/seed/logo2/158/48",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "partner-logo-3",
+      "description": "Placeholder for partner logo 3",
+      "imageUrl": "https://picsum.photos/seed/logo3/158/48",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "partner-logo-4",
+      "description": "Placeholder for partner logo 4",
+      "imageUrl": "https://picsum.photos/seed/logo4/158/48",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "partner-logo-5",
+      "description": "Placeholder for partner logo 5",
+      "imageUrl": "https://picsum.photos/seed/logo5/158/48",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "partner-logo-6",
+      "description": "Placeholder for partner logo 6",
+      "imageUrl": "https://picsum.photos/seed/logo6/158/48",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "customer-avatar-1",
+      "description": "Avatar for Jane Doe",
+      "imageUrl": "https://picsum.photos/seed/avatar1/48/48",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "customer-avatar-2",
+      "description": "Avatar for John Smith",
+      "imageUrl": "https://picsum.photos/seed/avatar2/48/48",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "customer-avatar-3",
+      "description": "Avatar for Sam Wilson",
+      "imageUrl": "https://picsum.photos/seed/avatar3/48/48",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "demo-video-thumbnail",
+      "description": "Thumbnail for product demo video",
+      "imageUrl": "https://picsum.photos/seed/demovid/1280/720",
+      "imageHint": "abstract tech"
+    }
+  ]
 }

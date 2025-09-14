@@ -1,0 +1,54 @@
+import Link from "next/link";
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
+import { Code, FileText, ArrowRight } from "lucide-react";
+
+const demos = [
+    {
+        icon: <Code className="h-8 w-8 text-accent" />,
+        title: "Code Generation",
+        description: "Generate code snippets in real-time from natural language prompts. See our AI in action.",
+        href: "/demos/code-generation"
+    },
+    {
+        icon: <FileText className="h-8 w-8 text-accent" />,
+        title: "RAG / Provenance",
+        description: "Ask a question and see how our AI provides answers with cited sources from a knowledge base.",
+        href: "/demos/rag-provenance"
+    }
+];
+
+export default function DemosPage() {
+    return (
+        <div className="container mx-auto px-4 md:px-6 py-16 sm:py-24">
+            <div className="text-center max-w-3xl mx-auto">
+                <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+                    Interactive Demos
+                </h1>
+                <p className="mt-6 text-lg text-muted-foreground">
+                    Experience the power of Horizon Labs firsthand. Explore our interactive demos to see how our AI can accelerate your workflow.
+                </p>
+            </div>
+
+            <div className="mt-20 max-w-2xl mx-auto grid gap-8 md:grid-cols-2">
+                {demos.map((demo) => (
+                    <Link href={demo.href} key={demo.title} className="block group">
+                        <Card className="h-full flex flex-col justify-between hover:border-accent transition-colors">
+                            <CardHeader>
+                                {demo.icon}
+                            </CardHeader>
+                            <CardContent>
+                                <CardTitle className="font-headline text-xl">{demo.title}</CardTitle>
+                                <CardDescription className="mt-2">{demo.description}</CardDescription>
+                            </CardContent>
+                            <div className="p-6 pt-0">
+                                <div className="flex items-center text-accent font-semibold">
+                                    Try Demo <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                                </div>
+                            </div>
+                        </Card>
+                    </Link>
+                ))}
+            </div>
+        </div>
+    );
+}
