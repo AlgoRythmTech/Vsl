@@ -5,7 +5,6 @@ import { Toaster } from "@/components/ui/toaster"
 import { siteConfig } from '@/config/site';
 import { cn } from '@/lib/utils';
 import './globals.css';
-import { HorizonAssistant } from '@/components/horizon-assistant';
 
 export const metadata: Metadata = {
   title: {
@@ -81,11 +80,8 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <SiteFooter />
         </div>
-        <HorizonAssistant />
         <Toaster />
       </body>
     </html>
   );
 }
-
-    

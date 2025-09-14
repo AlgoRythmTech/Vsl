@@ -13,7 +13,7 @@ export default function BookDemoPage() {
                         Schedule Your Demo
                     </h1>
                     <p className="mt-6 text-lg text-muted-foreground">
-                        Discover how AlgoRythm can revolutionize your development workflow. Fill out the form below, or ask our AI assistant to do it for you!
+                        Discover how AlgoRythm can revolutionize your development workflow. Fill out the form below to request a personalized demo.
                     </p>
                 </div>
 
@@ -56,5 +56,3 @@ export default function BookDemoPage() {
         </div>
     );
 }
-
-    
