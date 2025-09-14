@@ -9,7 +9,7 @@ import { siteConfig } from "@/config/site"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
 import { ScrollArea } from "@/components/ui/scroll-area"
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
+import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { Menu } from "lucide-react"
 
 export function MobileNav() {
@@ -27,9 +27,10 @@ export function MobileNav() {
         </Button>
       </SheetTrigger>
       <SheetContent side="left" className="pr-0">
+        <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
         <MobileLink
           href="/"
-          className="flex items-center"
+          className="flex items-center pl-6"
           onOpenChange={setOpen}
         >
           <Image src="/algorythm-logo.svg" alt="AlgoRythm Logo" width={24} height={24} className="mr-2" />
