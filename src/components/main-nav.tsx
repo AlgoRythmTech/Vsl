@@ -14,7 +14,12 @@ export function MainNav() {
   return (
     <div className="mr-4 hidden md:flex">
       <Link href="/" className="mr-6 flex items-center space-x-2">
-        <Image src="/algorythm-logo.svg" alt="AlgoRythm Logo" width={32} height={32} />
+        <div className="dark:hidden">
+          <Image src="/algorythm-logo.svg" alt="AlgoRythm Logo" width={32} height={32} />
+        </div>
+        <div className="hidden dark:block">
+          <Image src="/algorythm-logo-dark.svg" alt="AlgoRythm Logo" width={32} height={32} />
+        </div>
         <span className="hidden font-bold sm:inline-block font-headline">
           {siteConfig.name}
         </span>

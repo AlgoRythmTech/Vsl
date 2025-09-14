@@ -4,15 +4,15 @@ import { Code, FileText, ArrowRight } from "lucide-react";
 
 const demos = [
     {
-        icon: <Code className="h-8 w-8 text-accent" />,
+        icon: <Code className="h-8 w-8 text-primary" />,
         title: "Code Generation",
-        description: "Generate code snippets in real-time from natural language prompts. See our AI in action.",
+        description: "Generate UI components and code snippets in real-time from natural language prompts.",
         href: "/demos/code-generation"
     },
     {
-        icon: <FileText className="h-8 w-8 text-accent" />,
-        title: "RAG / Provenance",
-        description: "Ask a question and see how our AI provides answers with cited sources from a knowledge base.",
+        icon: <FileText className="h-8 w-8 text-primary" />,
+        title: "RAG & Document Q&A",
+        description: "Ask questions about your documents and get answers with cited sources from a knowledge base.",
         href: "/demos/rag-provenance"
     }
 ];
@@ -25,23 +25,25 @@ export default function DemosPage() {
                     Interactive Demos
                 </h1>
                 <p className="mt-6 text-lg text-muted-foreground">
-                    Experience the power of Horizon Labs firsthand. Explore our interactive demos to see how our AI can accelerate your workflow.
+                    Experience the power of AlgoRythm firsthand. Explore our interactive demos to see how our AI can accelerate your workflow.
                 </p>
             </div>
 
-            <div className="mt-20 max-w-2xl mx-auto grid gap-8 md:grid-cols-2">
+            <div className="mt-20 max-w-4xl mx-auto grid gap-8 md:grid-cols-2">
                 {demos.map((demo) => (
                     <Link href={demo.href} key={demo.title} className="block group">
-                        <Card className="h-full flex flex-col justify-between hover:border-accent transition-colors">
-                            <CardHeader>
-                                {demo.icon}
-                            </CardHeader>
-                            <CardContent>
-                                <CardTitle className="font-headline text-xl">{demo.title}</CardTitle>
-                                <CardDescription className="mt-2">{demo.description}</CardDescription>
-                            </CardContent>
+                        <Card className="h-full flex flex-col justify-between hover:border-primary transition-colors">
+                            <div>
+                                <CardHeader>
+                                    {demo.icon}
+                                </CardHeader>
+                                <CardContent>
+                                    <CardTitle className="font-headline text-xl">{demo.title}</CardTitle>
+                                    <CardDescription className="mt-2">{demo.description}</CardDescription>
+                                </CardContent>
+                            </div>
                             <div className="p-6 pt-0">
-                                <div className="flex items-center text-accent font-semibold">
+                                <div className="flex items-center text-primary font-semibold">
                                     Try Demo <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                                 </div>
                             </div>

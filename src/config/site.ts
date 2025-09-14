@@ -1,9 +1,10 @@
+
 export type SiteConfig = typeof siteConfig
 
 export const siteConfig = {
   name: "AlgoRythm",
   description:
-    "Enterprise-ready AI tools to design, train, deploy, and maintain production applications — faster, safer, and auditable.",
+    "An AI-native application development platform to build, train, and deploy enterprise-grade AI applications.",
   url: "https://horizon.algorythm.tech",
   mainNav: [
     {
@@ -11,29 +12,25 @@ export const siteConfig = {
       href: "/",
     },
     {
-      title: "Features",
-      href: "/features",
-    },
-    {
-      title: "Pricing",
-      href: "/pricing",
+      title: "About",
+      href: "/about",
     },
     {
       title: "Demos",
       href: "/demos",
     },
     {
-      title: "About",
-      href: "/about",
-    }
+      title: "Contact",
+      href: "/contact",
+    },
   ],
   footerNav: [
       {
         title: "Company",
         items: [
-          { title: "Careers", href: "/careers" },
-          { title: "Contact", href: "/contact" },
           { title: "About", href: "/about" },
+          { title: "Contact", href: "/contact" },
+          { title: "Careers", href: "/careers" },
         ],
       },
       {
@@ -46,8 +43,8 @@ export const siteConfig = {
       {
         title: "Resources",
         items: [
+          { title: "Demos", href: "/demos" },
           { title: "FAQ", href: "/faq" },
-          { title: "Docs", href: "/docs" },
         ],
       }
   ],
