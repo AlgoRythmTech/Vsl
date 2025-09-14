@@ -10,7 +10,7 @@ export function SiteFooter() {
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center space-x-2 mb-4">
-              <Icons.logo className="h-6 w-6" />
+              <span className="font-bold text-2xl font-mono">&lt;/&gt;</span>
               <span className="font-bold text-lg font-headline">{siteConfig.name}</span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-sm">
