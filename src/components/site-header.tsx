@@ -12,7 +12,8 @@ export function SiteHeader() {
       <div className="container flex h-14 items-center">
         <MainNav />
         <MobileNav />
-        <div className="flex flex-1 items-center justify-end space-x-2">
+        <div className="flex flex-1 items-center justify-end space-x-4">
+          <p className="font-mono text-muted-foreground">&lt;/&gt;</p>
           <nav className="flex items-center space-x-2">
             <Link
               href="/book-demo"
@@ -38,5 +39,3 @@ export function SiteHeader() {
     </header>
   )
 }
-
-    
