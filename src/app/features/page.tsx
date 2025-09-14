@@ -43,7 +43,7 @@ export default function FeaturesPage() {
                     Accelerate Your Entire Development Lifecycle
                 </h1>
                 <p className="mt-6 text-lg text-muted-foreground">
-                    Horizon Labs provides a comprehensive suite of tools designed to help you build, deploy, and scale applications faster and more securely than ever before.
+                    AlgoRythm provides a comprehensive suite of tools designed to help you build, deploy, and scale applications faster and more securely than ever before.
                 </p>
             </div>
 

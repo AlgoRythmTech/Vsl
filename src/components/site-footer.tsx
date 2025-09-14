@@ -1,6 +1,7 @@
 import { siteConfig } from "@/config/site"
 import { Icons } from "@/components/icons"
 import Link from "next/link"
+import Image from "next/image"
 
 export function SiteFooter() {
   return (
@@ -9,7 +10,7 @@ export function SiteFooter() {
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center space-x-2 mb-4">
-              <Icons.logo className="h-7 w-7" />
+              <Image src="/algorythm-logo.svg" alt="AlgoRythm Logo" width={32} height={32} />
               <span className="font-bold text-lg font-headline">{siteConfig.name}</span>
             </Link>
             <p className="text-sm text-primary-foreground/70 max-w-sm">
@@ -50,8 +51,8 @@ export function SiteFooter() {
         <div className="mt-12 border-t border-primary-foreground/10 pt-8 flex flex-col sm:flex-row justify-between items-center text-sm text-primary-foreground/50">
           <p>&copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
           <p className="mt-4 sm:mt-0">
-            Built with ❤️ by{' '}
-            <a href="https://github.com/AlgoRythmTech" target="_blank" rel="noopener noreferrer" className="underline hover:text-primary-foreground">AlgoRythm Horizon Labs</a>.
+            Built by{' '}
+            <a href="https://github.com/AlgoRythmTech" target="_blank" rel="noopener noreferrer" className="underline hover:text-primary-foreground">AlgoRythm Tech</a>.
           </p>
         </div>
       </div>

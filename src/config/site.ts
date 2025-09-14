@@ -1,7 +1,7 @@
 export type SiteConfig = typeof siteConfig
 
 export const siteConfig = {
-  name: "Horizon Labs",
+  name: "AlgoRythm",
   description:
     "Enterprise-ready AI tools to design, train, deploy, and maintain production applications — faster, safer, and auditable.",
   url: "https://horizon.algorythm.tech",
@@ -19,17 +19,13 @@ export const siteConfig = {
       href: "/pricing",
     },
     {
-      title: "Docs",
-      href: "/docs",
-    },
-    {
-      title: "Blog",
-      href: "/blog",
-    },
-    {
       title: "Demos",
       href: "/demos",
     },
+    {
+      title: "About",
+      href: "/about",
+    }
   ],
   footerNav: [
       {
@@ -51,7 +47,6 @@ export const siteConfig = {
         title: "Resources",
         items: [
           { title: "FAQ", href: "/faq" },
-          { title: "Blog", href: "/blog" },
           { title: "Docs", href: "/docs" },
         ],
       }

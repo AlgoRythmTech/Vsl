@@ -10,8 +10,8 @@ const faqs = [
     category: "General",
     questions: [
       {
-        q: 'What is Horizon Labs?',
-        a: 'Horizon Labs is an enterprise-grade AI platform that helps you design, build, and deploy production applications faster and more securely. It provides a suite of tools including AI-assisted development, backend-as-a-service, and automated DevOps.',
+        q: 'What is AlgoRythm?',
+        a: 'AlgoRythm is an enterprise-grade AI platform that helps you design, build, and deploy production applications faster and more securely. It provides a suite of tools including AI-assisted development, backend-as-a-service, and automated DevOps.',
       },
       {
         q: 'Who is this platform for?',
@@ -32,28 +32,15 @@ const faqs = [
       },
       {
         q: 'What languages and frameworks are supported?',
-        a: 'Horizon Labs currently supports generating applications with Next.js (React) and SvelteKit. Our BaaS can be integrated with any frontend framework via REST or GraphQL APIs.',
+        a: 'AlgoRythm currently supports generating applications with Next.js (React) and SvelteKit. Our BaaS can be integrated with any frontend framework via REST or GraphQL APIs.',
       },
-    ]
-  },
-  {
-    category: "Use Cases",
-    questions: [
-        {
-            q: 'How has EchoLife used Horizon Labs?',
-            a: 'EchoLife, a healthcare startup, used Horizon Labs to build their patient management platform. They leveraged our BaaS for secure data storage and used the AI assistant to generate HIPAA-compliant frontend components, reducing their development time by 40%.',
-        },
-        {
-            q: 'What about Astraea in the fintech sector?',
-            a: 'Astraea, a fintech company, utilized our platform to develop a new fraud detection system. The DevSecOps and SRE features were critical for meeting stringent regulatory requirements, and our code generation capabilities helped them iterate on complex algorithms quickly.',
-        }
     ]
   },
   {
     category: "Security & Compliance",
     questions: [
       {
-        q: 'How does Horizon Labs ensure security?',
+        q: 'How does AlgoRythm ensure security?',
         a: 'Security is at the core of our platform. We integrate security scanning (DevSecOps), data encryption, and role-based access control into every stage of the development lifecycle. Our AI is trained on secure coding practices to minimize vulnerabilities.',
       },
       {
@@ -73,7 +60,7 @@ export default function FAQPage() {
                         Frequently Asked Questions
                     </h1>
                     <p className="mt-6 text-lg text-muted-foreground">
-                        Find answers to common questions about Horizon Labs. If you can't find what you're looking for, feel free to contact us.
+                        Find answers to common questions about AlgoRythm. If you can't find what you're looking for, feel free to contact us.
                     </p>
                 </div>
                 <div className="mt-16 space-y-12">

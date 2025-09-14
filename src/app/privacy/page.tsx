@@ -1,11 +1,11 @@
 export default function PrivacyPage() {
   return (
-    <div className="bg-gray-50">
+    <div className="bg-gray-50 dark:bg-black">
       <div className="container mx-auto px-4 md:px-6 py-16 sm:py-24">
-        <div className="prose prose-lg mx-auto max-w-3xl">
+        <div className="prose prose-lg mx-auto max-w-3xl dark:prose-invert">
           <h1 className="font-headline">Privacy Policy</h1>
           <p className="lead">
-            Your privacy is important to us. It is AlgoRythm Horizon Labs' policy to
+            Your privacy is important to us. It is AlgoRythm's policy to
             respect your privacy regarding any information we may collect from
             you across our website.
           </p>
@@ -44,7 +44,7 @@ export default function PrivacyPage() {
 
           <h2>3. Log Files</h2>
           <p>
-            AlgoRythm Horizon Labs follows a standard procedure of using log files.
+            AlgoRythm follows a standard procedure of using log files.
             These files log visitors when they visit websites. All hosting
             companies do this and a part of hosting services' analytics. The
             information collected by log files include internet protocol (IP)

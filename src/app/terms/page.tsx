@@ -1,12 +1,12 @@
 export default function TermsPage() {
   return (
-    <div className="bg-gray-50">
+    <div className="bg-gray-50 dark:bg-black">
       <div className="container mx-auto px-4 md:px-6 py-16 sm:py-24">
-        <div className="prose prose-lg mx-auto max-w-3xl">
+        <div className="prose prose-lg mx-auto max-w-3xl dark:prose-invert">
           <h1 className="font-headline">Terms of Service</h1>
           <p className="lead">
             Please read these Terms of Service ("Terms", "Terms of Service")
-            carefully before using the AlgoRythm Horizon Labs website (the
+            carefully before using the AlgoRythm website (the
             "Service") operated by AlgoRythm Tech ("us", "we", or "our").
           </p>
 

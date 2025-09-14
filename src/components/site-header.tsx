@@ -5,7 +5,6 @@ import { cn } from "@/lib/utils"
 import { buttonVariants } from "@/components/ui/button"
 import { MainNav } from "@/components/main-nav"
 import { MobileNav } from "@/components/mobile-nav"
-import { HorizonLabsModal } from "./horizon-labs-modal"
 
 export function SiteHeader() {
   return (
@@ -18,13 +17,12 @@ export function SiteHeader() {
             <Link
               href="/book-demo"
               className={cn(
-                buttonVariants({ variant: "outline" }),
+                buttonVariants({ variant: "default" }),
                 "hidden sm:inline-flex"
               )}
             >
               Book a Demo
             </Link>
-            <HorizonLabsModal />
           </nav>
         </div>
       </div>

@@ -19,8 +19,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        headline: ['IBM Plex Sans', ...fontFamily.sans],
-        body: ['Roboto', ...fontFamily.sans],
+        headline: ['Lexend', ...fontFamily.sans],
+        body: ['Inter', ...fontFamily.sans],
       },
       colors: {
         background: 'hsl(var(--background))',

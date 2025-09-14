@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { Loader2, Sparkles } from 'lucide-react';
+import { generateCodeSnippet } from '@/ai/flows/code-generation-demo';
 
 export default function CodeGenerationPage() {
     const [prompt, setPrompt] = useState('Create a full-width hero section with a centered title, subtitle, and two CTA buttons using Tailwind CSS and React.');
@@ -16,44 +17,8 @@ export default function CodeGenerationPage() {
         setIsLoading(true);
         setGeneratedCode('');
         try {
-            // In a real app, you would call your server action here.
-            // const { codeSnippet } = await generateCodeSnippet({ prompt });
-            // For this demo, we simulate a streaming response.
-            const mockCode = `
-import React from 'react';
-
-const HeroSection = () => {
-  return (
-    <div className="bg-gray-900 text-white">
-      <div className="container mx-auto px-4 py-24 text-center">
-        <h1 className="text-4xl font-bold md:text-6xl">
-          Your Catchy Headline Here
-        </h1>
-        <p className="mt-4 text-lg text-gray-300">
-          A compelling subtitle that explains your value proposition.
-        </p>
-        <div className="mt-8 flex justify-center gap-4">
-          <button className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-6 rounded">
-            Primary CTA
-          </button>
-          <button className="bg-transparent hover:bg-gray-800 text-white font-bold py-3 px-6 border border-white rounded">
-            Secondary CTA
-          </button>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-export default HeroSection;
-            `;
-
-            let streamedCode = '';
-            for (let i = 0; i < mockCode.length; i++) {
-                await new Promise(resolve => setTimeout(resolve, 5));
-                streamedCode += mockCode[i];
-                setGeneratedCode(streamedCode);
-            }
+            const { codeSnippet } = await generateCodeSnippet({ prompt });
+            setGeneratedCode(codeSnippet);
         } catch (error) {
             console.error('Error generating code:', error);
             setGeneratedCode('// Sorry, something went wrong while generating the code.');
@@ -69,7 +34,7 @@ export default HeroSection;
                     Code Generation Demo
                 </h1>
                 <p className="mt-6 text-lg text-muted-foreground">
-                    Describe a UI component or function in plain English, and watch our AI bring it to life. This demo simulates a real-time code generation experience.
+                    Describe a UI component or function in plain English, and watch our AI bring it to life. This demo uses a live Genkit flow to generate code.
                 </p>
             </div>
 
