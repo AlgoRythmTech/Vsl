@@ -58,6 +58,18 @@ export default function AgentWorkflowPage() {
                 </p>
             </div>
 
+            <div className="mt-12 max-w-4xl mx-auto">
+                <div className="aspect-video bg-muted rounded-lg overflow-hidden border shadow-lg">
+                    <video
+                        src="/automation-video.mp4"
+                        controls
+                        className="w-full h-full object-cover"
+                    >
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
             <div className="mt-20 max-w-5xl mx-auto">
                 <div className="relative">
                     <div className="absolute left-1/2 top-4 bottom-4 w-px bg-border -translate-x-1/2 hidden md:block" aria-hidden="true"></div>
