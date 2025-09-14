@@ -2,7 +2,7 @@
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { BrainCircuit, Users, Goal, ShieldCheck } from "lucide-react";
+import { BrainCircuit, Users, Goal, ShieldCheck, Scale, Zap } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
@@ -29,7 +29,7 @@ const values = [
     },
     {
         icon: <Users className="h-8 w-8 mb-4 text-primary" />,
-        title: 'Customer-Centric',
+        title: 'Developer-Obsessed',
         description: 'Our users are at the heart of everything we do. We build tools that developers love and that drive tangible business impact.',
     },
     {
@@ -43,15 +43,16 @@ export default function AboutPage() {
     const aboutHero = PlaceHolderImages.find(img => img.id === 'about-hero');
 
     return (
-        <div>
+        <div className="bg-background">
             <section className="py-24 sm:py-32">
                 <div className="container mx-auto px-4 md:px-6">
                     <div className="text-center max-w-3xl mx-auto">
-                        <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+                        <p className="text-base font-semibold leading-7 text-primary font-headline">Our Story</p>
+                        <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl mt-2">
                             We are building the platform for the new era of software.
                         </h1>
                         <p className="mt-6 text-lg text-muted-foreground">
-                           AlgoRythm Tech was founded on the belief that AI will fundamentally change how software is built. Our mission is to provide developers with the tools they need to create, deploy, and scale the next generation of intelligent applications.
+                           AlgoRythm Tech was founded on the belief that AI will fundamentally change how software is built. Our mission is to provide developers with the tools they need to create, deploy, and scale the next generation of intelligent applications. We're a team of builders, innovators, and dreamers passionate about making AI development accessible to everyone.
                         </p>
                     </div>
                 </div>
@@ -68,7 +69,7 @@ export default function AboutPage() {
                             className="object-cover w-full aspect-[3/1]"
                             data-ai-hint={aboutHero.imageHint}
                             />
-                        <div className="absolute inset-0 bg-black/20" />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                      </div>
                 </section>
             )}
@@ -93,11 +94,12 @@ export default function AboutPage() {
                 </div>
             </section>
 
-             <section className="bg-muted py-24 sm:py-32">
+             <section className="bg-muted/50 py-24 sm:py-32">
                 <div className="container mx-auto px-4 md:px-6">
                     <div className="mx-auto max-w-2xl lg:text-center">
-                        <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                            Our Leadership
+                         <p className="text-base font-semibold leading-7 text-primary font-headline">Leadership</p>
+                        <h2 className="mt-2 font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+                            Meet Our Founder
                         </h2>
                     </div>
                     <div className="mt-16 flex justify-center">
@@ -108,12 +110,12 @@ export default function AboutPage() {
                                     alt={member.name}
                                     width={128}
                                     height={128}
-                                    className="rounded-full mb-4 shadow-md"
+                                    className="rounded-full mb-4 shadow-lg border-2 border-primary"
                                     data-ai-hint={member.dataAiHint}
                                 />
                                 <h3 className="font-headline text-xl font-bold">{member.name}</h3>
                                 <p className="text-primary font-semibold">{member.role}</p>
-                                <p className="mt-2 text-muted-foreground">{member.description}</p>
+                                <p className="mt-4 text-muted-foreground">{member.description}</p>
                             </div>
                         ))}
                     </div>
@@ -122,12 +124,12 @@ export default function AboutPage() {
 
             <section className="py-24 sm:py-32">
                 <div className="container mx-auto px-4 md:px-6 text-center">
-                    <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Join us on our mission</h2>
+                    <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Join Us On Our Mission</h2>
                     <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-                        We are always looking for talented and passionate individuals to help us build the future of software.
+                        We are always looking for talented and passionate individuals to help us build the future of software. If you're excited by the potential of AI, we'd love to hear from you.
                     </p>
                     <div className="mt-8">
-                        <Button asChild size="lg">
+                        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
                             <Link href="/careers">View Open Roles</Link>
                         </Button>
                     </div>
@@ -136,3 +138,5 @@ export default function AboutPage() {
         </div>
     )
 }
+
+    

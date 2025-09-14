@@ -17,11 +17,20 @@ export function SiteHeader() {
             <Link
               href="/book-demo"
               className={cn(
-                buttonVariants({ variant: "default" }),
-                "hidden sm:inline-flex"
+                buttonVariants({ variant: "default", size: "sm" }),
+                "hidden sm:inline-flex bg-primary hover:bg-primary/90 text-primary-foreground"
               )}
             >
               Book a Demo
+            </Link>
+             <Link
+              href="/contact"
+              className={cn(
+                buttonVariants({ variant: "ghost", size: "sm" }),
+                "hidden sm:inline-flex"
+              )}
+            >
+              Contact
             </Link>
           </nav>
         </div>
@@ -29,3 +38,5 @@ export function SiteHeader() {
     </header>
   )
 }
+
+    

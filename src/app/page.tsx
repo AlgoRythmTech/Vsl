@@ -4,8 +4,8 @@ import { siteConfig } from "@/config/site";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { BrainCircuit, Code, Layers, ShieldCheck, Workflow, Zap, ArrowRight } from "lucide-react";
-import { Card, CardHeader, CardContent, CardTitle } from "@/components/ui/card";
+import { BrainCircuit, Code, Layers, ShieldCheck, Workflow, Zap, ArrowRight, Check } from "lucide-react";
+import { Card, CardHeader, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
 
 
 const features = [
@@ -57,7 +57,7 @@ export default function Home() {
                         AlgoRythm is the unified platform for building production-grade AI applications. From startups to Fortune 500s, developers use our tools to train, deploy, and scale their AI-native products.
                     </p>
                     <div className="mt-10 flex justify-center gap-4">
-                        <Button asChild size="lg">
+                        <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
                             <Link href="/book-demo">Request a Demo</Link>
                         </Button>
                         <Button asChild size="lg" variant="outline">
@@ -118,7 +118,7 @@ export default function Home() {
                             Explore our interactive demos and see for yourself how AlgoRythm can accelerate your AI development.
                         </p>
                         <div className="mt-8 flex justify-center">
-                            <Button asChild size="lg">
+                            <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
                                 <Link href="/demos">
                                     View Interactive Demos <ArrowRight className="ml-2 h-5 w-5" />
                                 </Link>
@@ -131,3 +131,5 @@ export default function Home() {
     </div>
   );
 }
+
+    

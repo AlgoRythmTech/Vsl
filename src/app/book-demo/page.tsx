@@ -6,7 +6,7 @@ import { Textarea } from "@/components/ui/textarea";
 
 export default function BookDemoPage() {
     return (
-        <div className="bg-gray-50 dark:bg-black">
+        <div className="bg-background">
             <div className="container mx-auto px-4 md:px-6 py-16 sm:py-24">
                 <div className="text-center max-w-3xl mx-auto">
                     <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
@@ -18,9 +18,9 @@ export default function BookDemoPage() {
                 </div>
 
                 <div className="mt-16 max-w-lg mx-auto">
-                    <Card className="w-full">
+                    <Card className="w-full border-primary/20 shadow-lg">
                         <CardHeader>
-                            <CardTitle className="font-headline">Tell Us About Yourself</CardTitle>
+                            <CardTitle className="font-headline text-primary">Tell Us About Yourself</CardTitle>
                             <CardDescription>This will help us tailor the demo to your needs.</CardDescription>
                         </CardHeader>
                         <CardContent>
@@ -47,7 +47,7 @@ export default function BookDemoPage() {
                                     <Label htmlFor="use-case">What are you hoping to build?</Label>
                                     <Textarea id="use-case" placeholder="Describe your project or use case..." />
                                 </div>
-                                <Button type="submit" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground">Submit Request</Button>
+                                <Button type="submit" className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">Submit Request</Button>
                             </form>
                         </CardContent>
                     </Card>
@@ -56,3 +56,5 @@ export default function BookDemoPage() {
         </div>
     );
 }
+
+    

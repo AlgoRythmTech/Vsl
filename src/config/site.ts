@@ -23,10 +23,6 @@ export const siteConfig = {
       title: "Blog",
       href: "/blog",
     },
-    {
-      title: "Contact",
-      href: "/contact",
-    },
   ],
   footerNav: [
       {
@@ -62,3 +58,5 @@ export const siteConfig = {
     secondary_email: "missionastraea@algorythmtech.in",
   },
 }
+
+    

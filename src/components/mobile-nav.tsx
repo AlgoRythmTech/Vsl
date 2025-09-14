@@ -27,13 +27,13 @@ export function MobileNav() {
         </Button>
       </SheetTrigger>
       <SheetContent side="left" className="pr-0">
-        <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
+        <SheetTitle className="sr-only">Menu</SheetTitle>
         <MobileLink
           href="/"
           className="flex items-center pl-6"
           onOpenChange={setOpen}
         >
-          <Image src="/algorythm-logo-dark.svg" alt="AlgoRythm Logo" width={24} height={24} className="mr-2" />
+          <Image src="/algorythm-logo.svg" alt="AlgoRythm Logo" width={24} height={24} className="mr-2" />
           <span className="font-bold">{siteConfig.name}</span>
         </MobileLink>
         <ScrollArea className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
@@ -85,3 +85,5 @@ function MobileLink({
     </Link>
   )
 }
+
+    
