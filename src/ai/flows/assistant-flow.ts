@@ -28,8 +28,6 @@ export async function askAssistant(input: AssistantInput): Promise<AssistantOutp
 const prompt = ai.definePrompt({
   name: 'assistantPrompt',
   input: {schema: AssistantInputSchema},
-  // We don't specify an output schema here because the output can be either
-  // a direct answer or a tool request. We will handle this in the flow.
   tools: [bookDemo],
   system: `You are Horizon Assistant, a helpful AI assistant for AlgoRythm.
   You are friendly and conversational.
@@ -47,29 +45,28 @@ const assistantFlow = ai.defineFlow(
   },
   async (input) => {
     const response = await prompt(input);
+
+    if (!response) {
+      return { answer: "Sorry, I had trouble getting a response from the model. Please check your API key and try again." };
+    }
+
     const toolRequest = response.toolRequest();
 
     if (toolRequest) {
-      // The model asked to use a tool.
-      const toolResponse = await toolRequest.run(bookDemo);
+      const toolResponse = await toolRequest.run();
       
-      // Check if the tool executed successfully and returned the expected output.
       if (toolResponse?.output?.message) {
-        // The tool's output schema has a 'message' field.
         return { answer: toolResponse.output.message };
       }
       
-      // Fallback if the tool runs but fails to produce the expected output.
-      return { answer: "I seem to have trouble using my tools right now. Please try again in a moment." };
+      return { answer: "I tried to perform an action, but something went wrong. Please try again." };
     }
 
     const answer = response.text();
     if (answer) {
-      // The model returned a direct text answer.
       return { answer };
     }
     
-    // Fallback response if the model doesn't return text or a tool request.
     return { answer: "Sorry, I'm having trouble understanding. Could you please rephrase your request?" };
   }
 );
